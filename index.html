@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NullGrid — Privacy Policy &amp; Legal Notices</title>
+  <meta name="description" content="Privacy Policy (EN/FR), Authorized Use notice, and GNU GPLv3 attribution for NullGrid (io.nullgrid.deck)." />
+  <meta name="color-scheme" content="dark light" />
+  <style>
+    :root {
+      --bg: #070a0f;
+      --surface: #0e141d;
+      --border: rgba(148, 163, 184, 0.22);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #39ff14;
+      --accent-soft: rgba(57, 255, 20, 0.1);
+      --warn-bg: rgba(245, 158, 11, 0.1);
+      --warn-border: rgba(245, 158, 11, 0.45);
+      --warn-text: #fde68a;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --border: rgba(15, 23, 42, 0.14);
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #15803d;
+        --accent-soft: rgba(21, 128, 61, 0.08);
+        --warn-bg: rgba(245, 158, 11, 0.12);
+        --warn-border: rgba(180, 83, 9, 0.35);
+        --warn-text: #78350f;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px 64px;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    header {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.75rem; letter-spacing: -0.02em; }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    h3 { margin: 20px 0 6px; font-size: 1rem; color: var(--text); }
+    p, li { color: var(--muted); font-size: 0.96rem; }
+    strong { color: var(--text); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.88em;
+      background: var(--accent-soft);
+      color: var(--text);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    .meta { font-size: 0.9rem; color: var(--muted); margin: 4px 0 14px; }
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .pill:hover { border-color: var(--accent); text-decoration: none; }
+    section {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .callout {
+      border: 1px solid var(--warn-border);
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 0.92rem;
+      margin-top: 12px;
+    }
+    .callout strong { color: var(--warn-text); }
+    ul { padding-left: 20px; margin: 8px 0; }
+    li { margin-bottom: 6px; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>NullGrid — Privacy Policy &amp; Legal Notices</h1>
+      <p class="meta">
+        App: <code>io.nullgrid.deck</code> &middot;
+        Effective date: <strong>December 28, 2026</strong> &middot;
+        Contact / Privacy Officer: <a href="mailto:meeradtf99@gmail.com">meeradtf99@gmail.com</a>
+      </p>
+      <nav class="nav" aria-label="Page sections">
+        <a class="pill" href="#en">English Privacy Policy</a>
+        <a class="pill" href="#fr">Fran&ccedil;ais (Loi 25)</a>
+        <a class="pill" href="#legal">Authorized Use &amp; Regulatory</a>
+        <a class="pill" href="#licenses">GNU GPLv3 &amp; Attributions</a>
+      </nav>
+    </header>
+
+    <section id="en">
+      <h2>Privacy Policy (English)</h2>
+
+      <h3>1. Overview</h3>
+      <p>
+        <strong>NullGrid</strong> is an <strong>offline-first hardware bench, RF utility, and serial console app</strong>.
+        It does <strong>not</strong> include third-party advertising SDKs, analytics SDKs, crash-reporting trackers,
+        or cloud account servers. This policy applies to the Android app (<code>io.nullgrid.deck</code>).
+      </p>
+
+      <h3>2. Data Processed Strictly On-Device</h3>
+      <p>Any data you enter, import, or record stays <strong>exclusively on your device</strong> and is never transmitted to the developer:</p>
+      <ul>
+        <li><strong>Local Operator Profile (Optional):</strong> A display name/callsign and email entered in <em>Account &amp; Plans</em> are saved locally in device storage only (no remote account is created).</li>
+        <li><strong>Vault Records &amp; Notes:</strong> Signal captures, IR layouts, HID macro drafts, SIP template drafts, and notes stay in local app storage. Local storage is <strong>not encrypted</strong>; do not store production passwords or sensitive secrets inside NullGrid.</li>
+        <li><strong>Microphone / Audio (Optional):</strong> If you manually trigger the Off-Grid Mesh voice-memo airtime estimator, audio is recorded temporarily on-device solely to estimate packet size and airtime. It is never uploaded.</li>
+        <li><strong>Bluetooth, USB-OTG &amp; NFC:</strong> Used strictly to communicate with hardware devices or tags you explicitly choose. <code>BLUETOOTH_SCAN</code> sets <code>neverForLocation</code> on Android 12+ and is not used to determine or track your location.</li>
+        <li><strong><code>INTERNET</code> Permission:</strong> Reserved for Capacitor WebView internals and potential future opt-in features (such as Google Play Billing). The current offline build performs no background telemetry or tracking requests.</li>
+      </ul>
+
+      <h3>3. Data Sharing &amp; Exports</h3>
+      <p>
+        We do <strong>not</strong> sell, rent, or share your personal information with third parties. When you manually
+        export or share a file (<code>.sub</code>, <code>.ir</code>, <code>.nfc</code>, <code>.json</code>, <code>.conf</code>, <code>.txt</code>),
+        Android&rsquo;s system share sheet sends it only to the app or destination you select.
+      </p>
+
+      <h3>4. Retention &amp; Data Deletion</h3>
+      <p>Because NullGrid operates offline with no cloud backend, you control all stored data directly:</p>
+      <ul>
+        <li>Tap <strong>Sign Out</strong> in <em>Account &amp; Plans</em> to clear the optional local Operator Profile.</li>
+        <li>Delete individual items or tap <strong>Reset Samples</strong> in <em>Themes &amp; Vault</em>.</li>
+        <li>Clear app data in Android <strong>Settings &rarr; Apps &rarr; NullGrid &rarr; Storage</strong>, or uninstall the app, to permanently remove all local data.</li>
+      </ul>
+
+      <h3>5. Children&rsquo;s Privacy</h3>
+      <p>
+        NullGrid is intended for adults and technically inclined users (<strong>13+ / 18+</strong> depending on store rating).
+        It is not directed at children under 13 and does not knowingly collect personal information from children.
+      </p>
+
+      <h3>6. Canada &amp; United States Privacy Rights</h3>
+      <ul>
+        <li><strong>Canada (PIPEDA &amp; Quebec Law 25):</strong> Contact the Privacy Officer at <a href="mailto:meeradtf99@gmail.com">meeradtf99@gmail.com</a> for any privacy inquiry, access request, or complaint.</li>
+        <li><strong>United States (CCPA/CPRA &amp; State Laws):</strong> NullGrid does not sell or share personal information for cross-context behavioral advertising.</li>
+      </ul>
+
+      <h3>7. Contact &amp; Changes</h3>
+      <p>
+        For support, security disclosures, or privacy questions, email <a href="mailto:meeradtf99@gmail.com">meeradtf99@gmail.com</a>.
+        If this policy changes (for example, if cloud sync or Google Play Billing is introduced later), the effective date above will be updated before the change takes effect.
+      </p>
+    </section>
+
+    <section id="fr">
+      <h2>Politique de confidentialit&eacute; (Fran&ccedil;ais &mdash; Loi 25, Qu&eacute;bec)</h2>
+      <p>
+        <strong>Responsable de la protection des renseignements personnels :</strong>
+        <a href="mailto:meeradtf99@gmail.com">meeradtf99@gmail.com</a><br />
+        <strong>Date d&rsquo;entr&eacute;e en vigueur :</strong> 28 d&eacute;cembre 2026
+      </p>
+      <p>
+        <strong>NullGrid</strong> (<code>io.nullgrid.deck</code>) fonctionne <strong>hors ligne</strong>.
+        L&rsquo;application n&rsquo;int&egrave;gre aucun traceur publicitaire, outil d&rsquo;analyse ou serveur infonuagique tiers.
+      </p>
+      <ul>
+        <li><strong>Donn&eacute;es locales uniquement :</strong> Les notes, profils locaux (nom/courriel optionnels), configurations et enregistrements audio temporaires de l&rsquo;estimateur Mesh restent <strong>exclusivement sur votre appareil</strong> et ne nous sont jamais transmis.</li>
+        <li><strong>Permissions mat&eacute;rielles :</strong> Le Bluetooth (<code>neverForLocation</code> sous Android 12+), l&rsquo;USB-OTG, le NFC et le microphone ne sont utilis&eacute;s que pour les fonctions que vous d&eacute;clenchez manuellement.</li>
+        <li><strong>Partage de donn&eacute;es :</strong> Nous ne vendons ni ne partageons aucune donn&eacute;e personnelle. Tout export de fichier passe uniquement par le menu de partage Android vers la destination que vous choisissez.</li>
+        <li><strong>Suppression des donn&eacute;es :</strong> Utilisez <strong>Sign Out</strong> ou <strong>Reset Samples</strong> dans l&rsquo;application, effacez le stockage dans les param&egrave;tres Android, ou d&eacute;sinstallez NullGrid.</li>
+        <li><strong>Contact :</strong> Pour toute question relative &agrave; la vie priv&eacute;e, &eacute;crivez &agrave; <a href="mailto:meeradtf99@gmail.com">meeradtf99@gmail.com</a>.</li>
+      </ul>
+    </section>
+
+    <section id="legal">
+      <h2>Authorized Use &amp; Regulatory Notices</h2>
+      <div class="callout">
+        <strong>Authorized Use Only:</strong> NullGrid is provided strictly for education, hardware diagnostics,
+        interoperability, and authorized testing on devices, tags, and networks you own or have explicit written
+        permission to test. Users are responsible for complying with all applicable laws, including the
+        <strong>U.S. CFAA</strong>, <strong>Canada Criminal Code s. 342.1 / s. 342.2</strong>,
+        <strong>FCC Part 15 (USA)</strong>, <strong>ISED Canada (RSS-210 / RSS-247)</strong>, and local RF regulations.
+        Standard smartphones cannot transmit Sub-GHz RF without external user-owned transceiver hardware.
+      </div>
+    </section>
+
+    <section id="licenses">
+      <h2>GNU GPLv3 &amp; Third-Party Attributions</h2>
+      <p>
+        NullGrid is distributed under the <strong>GNU General Public License v3.0 (GPLv3)</strong>.
+        The Android build bundles GPLv3 terminal libraries from <code>termux/termux-app</code>
+        (<code>terminal-emulator</code> and <code>terminal-view</code>, with Apache 2.0 component exceptions
+        documented in the source repository&rsquo;s <code>THIRD_PARTY_TERMUX_LICENSE.md</code>).
+      </p>
+      <p>
+        Corresponding GPLv3 source code information: request via <a href="mailto:meeradtf99@gmail.com">meeradtf99@gmail.com</a>
+        or visit the public source repository URL when published.
+      </p>
+      <p>
+        <em>Non-affiliation:</em> NullGrid is an independent project and is not affiliated with, endorsed by,
+        or sponsored by Flipper Devices, Hak5, Espressif, or Offensive Security.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 NullGrid &middot; Contact: <a href="mailto:meeradtf99@gmail.com">meeradtf99@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
